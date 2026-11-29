@@ -36,16 +36,13 @@ PRODUCT_PACKAGES += \
     Chrome \
     Chrome-Stub \
     GoogleContacts \
-    GoogleTTS \
     LatinIMEGooglePrebuilt \
     LocationHistoryPrebuilt \
     MarkupGoogle_v2 \
     PixelThemesStub2026 \
-    SoundPickerPrebuilt_3.4 \
     TrichromeLibrary \
     TrichromeLibrary-Stub \
     WallpaperAIPrebuilt_10000372 \
-    WallpaperEmojiPrebuilt-p26-foldable-wallpaper \
     WebViewGoogle \
     WebViewGoogle-Stub \
     talkback
@@ -71,7 +68,6 @@ PRODUCT_PACKAGES += \
     DeviceIntelligenceNetworkPrebuiltAstrea \
     DevicePersonalizationPrebuiltPixel2020 \
     FilesPrebuilt \
-    GoogleDialer \
     GoogleRestorePrebuilt-v1054408 \
     KidsSupervisionStub \
     OdadPrebuilt \
@@ -104,11 +100,6 @@ PRODUCT_PACKAGES += \
     GoogleExtShared \
     GooglePrintRecommendationService
 
-# system/priv-app
-PRODUCT_PACKAGES += \
-    DocumentsUIGoogle \
-    TagGoogle
-
 # system_ext/app
 PRODUCT_PACKAGES += \
     EmergencyInfoGoogleNoUi \
@@ -135,10 +126,7 @@ PRODUCT_PACKAGES += \
     PrebuiltGmsCoreVic_MapsDynamite \
     PrebuiltGmsCoreVic_MeasurementDynamite \
     AndroidPlatformServices \
-    MlkitBarcodeUIPrebuilt \
-    SpoonPcPrebuilt \
-    TfliteDynamitePrebuilt \
-    VisionBarcodePrebuilt
+    SpoonPcPrebuilt
 
 $(call inherit-product, vendor/gms/product/blobs/product_blobs.mk)
 $(call inherit-product, vendor/gms/system/blobs/system_blobs.mk)
