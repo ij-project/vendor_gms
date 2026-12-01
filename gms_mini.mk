@@ -42,7 +42,6 @@ PRODUCT_PACKAGES += \
     PixelThemesStub2026 \
     TrichromeLibrary \
     TrichromeLibrary-Stub \
-    WallpaperAIPrebuilt_10000372 \
     WebViewGoogle \
     WebViewGoogle-Stub \
     talkback
@@ -61,27 +60,23 @@ endif
 
 # product/priv-app
 PRODUCT_PACKAGES += \
-    AndroidAutoStubPrebuilt \
     CarrierLocation \
     ConfigUpdater \
     CustomizationBundlePrebuiltFullVersion \
     DeviceIntelligenceNetworkPrebuiltAstrea \
     DevicePersonalizationPrebuiltPixel2020 \
-    FilesPrebuilt \
     GoogleRestorePrebuilt-v1054408 \
     KidsSupervisionStub \
     OdadPrebuilt \
     PartnerSetupPrebuilt \
     Phonesky \
-    PrebuiltBugle \
     PrebuiltDeskClockGoogle_76060331 \
     PrebuiltPixelCoreServices \
     SettingsIntelligenceGooglePrebuilt \
     SetupWizardPrebuilt_cd1a \
     TurboPrebuilt \
     Velvet \
-    VerifierPrebuiltClassic \
-    WellbeingPrebuilt
+    VerifierPrebuiltClassic
 
 ifneq ($(filter Google google,$(PRODUCT_MANUFACTURER)),)
 PRODUCT_PACKAGES += \
