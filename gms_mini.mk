@@ -107,6 +107,7 @@ PRODUCT_PACKAGES += \
     GoogleServicesFramework \
     MoseyApp \
     NexusLauncherRelease \
+    SetupWizardPixelPrebuilt_cd1a \
     WallpaperPickerGoogleRelease
 
 # PrebuiltGmsCore
